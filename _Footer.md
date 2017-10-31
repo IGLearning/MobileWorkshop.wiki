@@ -1,2 +1,2 @@
-written and maintained by Shayoke Mukherjee.
+written and maintained by S. Mukherjee.
 Copyright 2017 © IG Group
