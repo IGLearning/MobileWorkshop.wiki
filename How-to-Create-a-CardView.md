@@ -1,3 +1,5 @@
+**Note that these are only guidelines, and should be taken with a pinch of salt. Nothing here _has_ to be done this way, but we've tried it, and it works.**
+
 ### 1. Start with a `Model`
 *eg. `BalanceModel`*
 
@@ -15,3 +17,9 @@
 
 - Create a private constructor, and a static `newInstance` method. You'll need this for later. Make sure to set the right layout name here as well, it's easy to forget.
 - `Bind` your views! We're using [Butterknife](http://jakewharton.github.io/butterknife/) (a popular Android view binding library made by Square) to do this. Make sure you bind to the right types (`TextViews` in the XML layout are actually `TextViews` in the code) or else you'll likely crash on startup.
+- Override the `setup` method. This is where you can use all the logic you've set up in your model, and display it. I find the `instanceof` operator incredibly useful here.
+
+### 4. Link it all together
+
+- Open up the correct `Fragment` class (on the 'My Account' page? You'd want `MyAccountFragment`), and in the `setupCards` method, create, initialise, and add in your models. For streaming, constantly updating models make sure to look at the existing implementations for an idea of how to get it working.
+- In the corresponding `Adapter` class add in the type you've created in the `onCreateViewHolder` method. We're using Android's super-powerful [`RecyclerView`](https://developer.android.com/reference/android/support/v7/widget/RecyclerView.html) widget here.
