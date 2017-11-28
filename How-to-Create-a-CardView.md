@@ -4,7 +4,7 @@
 *eg. `BalanceModel`*
 
 - Create a new Java class, and decide what values your model is going to have.
-- Your new class should extend `CardView`, to make it suitable for showing on a card. Use a `public static final int` to set this - calling it `TYPE` - and make sure that this value isn't repeated by any of the other models. It could cause some strange errors.
+- Your new class should extend `BaseCardView`, to make it suitable for showing on a card. Use a `public static final int` to set this - calling it `TYPE` - and make sure that this value isn't repeated by any of the other models. It could cause some strange errors. Try starting at 7!
 
 ### 2. Create a layout
 *eg. `cardview_balance`*
